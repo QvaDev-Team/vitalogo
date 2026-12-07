@@ -1,0 +1,10 @@
+{
+  "name": "@vitalogo/py-service",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "python3 src/main.py",
+    "start": "python3 src/main.py",
+    "build": "python3 -m py_compile src/main.py"
+  }
+}

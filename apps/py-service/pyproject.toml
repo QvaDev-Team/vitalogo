@@ -1,0 +1,6 @@
+[project]
+name = "vitalogo-py-service"
+version = "0.1.0"
+description = "Python backend service for Vitalogo"
+requires-python = ">=3.11"
+dependencies = []
